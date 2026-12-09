@@ -1,0 +1,4 @@
+kernel,erosi_terbaik_iterasi,MAE_erosi_gabungan,MAE_erosi_batch_01,MAE_erosi_batch_02,hybrid_terbaik_iterasi,MAE_hybrid_gabungan,MAE_hybrid_batch_01,MAE_hybrid_batch_02,dipilih_seragam
+3x3,12,5.638,8.815,1.35,2,1.34,1.926,0.55,PEMBANDING
+5x5,7,4.319,6.889,0.85,1,1.362,1.926,0.6,YA
+7x7,5,4.213,6.704,0.85,1,1.489,2.0,0.8,PEMBANDING

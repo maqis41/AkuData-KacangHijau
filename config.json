@@ -1,0 +1,32 @@
+{
+  "project_name": "proyek_kel1-17_15_06",
+  "github_url": "https://github.com/maqis41/AkuData-KacangHijau",
+  "max_dataset_mb": 20.0,
+  "use_flatfield": true,
+  "exclude_border": true,
+  "noises": ["tanpa_noise", "gaussian", "salt_pepper"],
+  "noise_seed": 42,
+  "gaussian_noise_sigma": 25.0,
+  "salt_pepper_density": 0.10,
+  "filters": ["tanpa_filter", "mean", "gaussian", "median"],
+  "mean_ksize": 5,
+  "gaussian_ksize": 5,
+  "gaussian_filter_sigma": 1.5,
+  "median_ksize": 5,
+  "kernel_shape": "ellipse",
+  "preferred_kernel": 5,
+  "min_area": 60,
+  "fill_holes": true,
+  "area_merge_ratio": 1.5,
+  "erosions_grid": [
+    [0, 0], [3, 4], [3, 8],
+    [5, 1], [5, 3], [5, 4], [5, 6], [5, 7], [5, 8], [5, 9], [5, 10],
+    [7, 4], [7, 5], [7, 6], [7, 8]
+  ],
+  "erosions_sweep": [
+    [0, 0],
+    [3, 2], [3, 4], [3, 6], [3, 8], [3, 10], [3, 12],
+    [5, 1], [5, 2], [5, 3], [5, 4], [5, 5], [5, 6], [5, 7], [5, 8], [5, 9], [5, 10], [5, 12],
+    [7, 1], [7, 2], [7, 3], [7, 4], [7, 5], [7, 6], [7, 7], [7, 8], [7, 10]
+  ]
+}

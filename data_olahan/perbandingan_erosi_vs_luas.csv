@@ -1,0 +1,5 @@
+metode,konfigurasi,MAE,penurunan_vs_baseline_objek,penurunan_vs_baseline_persen,rata2_terdeteksi,rata2_manual
+1. Tanpa Erosi (ndimage.label),"K=0, It=0",6.936,0.0,0.0,24.43,31.36
+2. Erosi Optimal (K5_I7),"Elips 5x5, It=7",4.319,2.617,37.73,27.04,31.36
+3. Estimasi Luas (>1.5x Median),Tanpa erosi + aturan luas,1.319,5.617,80.98,30.38,31.36
+4. Erosi Ringan + Estimasi Luas,"Elips 5x5, It=1 + luas",1.362,5.574,80.37,30.72,31.36

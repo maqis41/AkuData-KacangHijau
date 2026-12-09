@@ -1,0 +1,4 @@
+batch,jumlah_foto,rentang_manual,rata2_manual,MAE_tanpa_erosi,MAE_erosi_optimal,MAE_estimasi_luas,MAE_hybrid,penurunan_erosi_persen,penurunan_hybrid_persen
+batch_01,27,10-47,25.19,10.37,6.889,2.037,1.926,33.57,81.43
+batch_02,20,32-50,39.7,2.3,0.85,0.35,0.6,63.04,73.91
+gabungan,47,10-50,31.36,6.936,4.319,1.319,1.362,37.73,80.37

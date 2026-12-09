@@ -1,0 +1,13 @@
+noise,filter,MAE_tanpa_erosi,rata2_deteksi_raw_k0,erosi_optimal_label,MAE_erosi_optimal,MAE_estimasi_luas_k0,hybrid_label,MAE_hybrid
+tanpa_noise,tanpa_filter,6.936,28.2,K5_I7,4.319,1.319,K5_I1,1.362
+tanpa_noise,mean,7.489,24.3,K5_I7,5.191,1.34,K5_I1,1.319
+tanpa_noise,gaussian,7.34,24.7,K5_I7,4.915,1.319,K5_I1,1.277
+tanpa_noise,median,7.362,24.7,K5_I7,4.979,1.319,K5_I1,1.234
+gaussian,tanpa_filter,94.489,14152.6,K5_I8,4.468,171.0,K5_I1,6.979
+gaussian,mean,7.596,25.1,K5_I8,5.021,1.298,K5_I1,1.277
+gaussian,gaussian,7.404,25.1,K5_I8,4.83,1.319,K5_I1,1.298
+gaussian,median,7.532,26.3,K5_I8,4.872,1.319,K5_I1,1.298
+salt_pepper,tanpa_filter,6.681,68444.4,K5_I7,3.787,1.426,K5_I1,1.362
+salt_pepper,mean,7.681,49.5,K5_I7,5.085,1.426,K5_I1,1.34
+salt_pepper,gaussian,7.638,96.4,K5_I7,4.936,1.362,K5_I1,1.298
+salt_pepper,median,7.426,25.0,K5_I7,5.0,1.298,K5_I1,1.277
